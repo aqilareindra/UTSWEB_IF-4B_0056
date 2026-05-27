@@ -1,9 +1,30 @@
-*
+:root {
+    --bg: #1a1a1a;
+    --text: #ddd6fe;
+}
 
 body {
-    background-image: url(./img/screen.png);
-    background-position: center;
-    background-attachment: fixed;
-    min-height: 100vh;
+    min-height: 2000px;
+    background-color: var(--bg);
 }
+
+#welcome {
+    position: relative;
+    background-image: url("./img/screen.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ddd6fe;
+    font-family: Roboto Slab, serif;
+    font-size: 2.5rem;
+    margin-top: -4rem;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+
 
