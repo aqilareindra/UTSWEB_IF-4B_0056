@@ -1,6 +1,7 @@
 :root {
     --bg: #1a1a1a;
     --text: #ddd6fe;
+    --text2: #8b5cf6;
 }
 
 body {
@@ -9,26 +10,51 @@ body {
 }
 
 #welcome {
-    position: relative;
-    background-image: url("./img/screen.png");
+    background-image: url("./img/screen.PNG");
     background-size: cover;
     background-position: center;
-    display: flex;
     justify-content: center;
     align-items: center;
-    color: #ddd6fe;
-    font-family: Roboto Slab, serif;
-    font-size: 2.5rem;
     padding-top: 6rem;
-    padding-bottom: 6rem;
+    padding-bottom: 12rem;
     min-height: 100vh;
     overflow: hidden;
 }
 
+#welcome h1 {
+    color: #ddd6fe;
+    font-family: Roboto Slab, serif;
+    font-size: 3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+
+}
+
+#welcome h3 {
+    font-size: 2rem;
+    font-weight: 400;
+    font-family: Roboto Slab, serif;
+    color: #fff;
+}
+
+#welcome h2 {
+    font-size: 4rem;
+    font-weight: 900;
+    font-family: arial, sans-serif;
+    color: var(--text2);
+}
+
+#welcome p {
+    font-size: 1rem;
+    font-weight: 400;
+    font-family: Roboto Slab, serif;
+    color: var(--text);
+}
+
 /* media */
-@media (max-width: 767px) {
+@media (max-width: 768px) {
     .navbar-collapse {
-        background-color: rgba(26, 26, 26, 0.95); /* Warna senada navbar */
+        background-color: rgba(26, 26, 26, 0.95); 
         padding: 1rem;
         border-radius: 10px;
         margin-top: 10px;
@@ -40,7 +66,4 @@ body {
     }
 }
 
-@media (min-width: 576px) {
-    
-}
 
