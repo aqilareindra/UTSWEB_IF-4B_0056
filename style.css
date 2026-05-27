@@ -19,12 +19,28 @@ body {
     color: #ddd6fe;
     font-family: Roboto Slab, serif;
     font-size: 2.5rem;
-    margin-top: -4rem;
     padding-top: 6rem;
     padding-bottom: 6rem;
     min-height: 100vh;
     overflow: hidden;
 }
 
+/* media */
+@media (max-width: 767px) {
+    .navbar-collapse {
+        background-color: rgba(26, 26, 26, 0.95); /* Warna senada navbar */
+        padding: 1rem;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+    
+    .nav-link {
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
 
+@media (min-width: 576px) {
+    
+}
 
