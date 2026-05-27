@@ -1,0 +1,9 @@
+*
+
+body {
+    background-image: url(./img/screen.png);
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
