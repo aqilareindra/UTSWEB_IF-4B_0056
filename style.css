@@ -3,6 +3,7 @@
     --bg2: #1b1b1b;
     --text: #ddd6fe;
     --text2: #8b5cf6;
+    --dp: #6d28d9;
 }
 
 body {
@@ -58,6 +59,15 @@ body {
 /* Profile */
 #profile h1 {
     color: var(--text2);
+}
+
+#profile img {
+    width: 550px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2.8px solid var(--dp);
+    margin-top: 2rem
 }
 
 /* media */
