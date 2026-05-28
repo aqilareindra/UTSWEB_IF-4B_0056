@@ -21,6 +21,7 @@ body {
     padding-bottom: 12rem;
     min-height: 100vh;
     overflow: hidden;
+    background-repeat: no-repeat;
 }
 
 #welcome h1 {
@@ -54,11 +55,14 @@ body {
     font-weight: 400;
     font-family: Roboto Slab, serif;
     color: var(--text);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 }
 
 /* Profile */
-#profile h1 {
+.heading-profile {
     color: var(--text2);
+    font-family: Roboto Slab, serif;
+    font-size: 2.5rem;
 }
 
 #profile img {
@@ -68,6 +72,24 @@ body {
     border-radius: 10px;
     border: 2.8px solid var(--dp);
     margin-top: 2rem
+}
+
+.profile-body {
+    padding: 2rem;
+}
+
+.profile-body h1 {
+    color: var(--text2);
+    font-family: Roboto Slab, serif;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.profile-body p {
+    color: var(--text);
+    font-family: Roboto Slab, serif;
+    font-size: 1rem;
+    line-height: 1.6;
 }
 
 /* media */
