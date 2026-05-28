@@ -7,7 +7,7 @@
 }
 
 body {
-    min-height: 2000px;
+    min-height: 4000px;
     background-color: var(--bg);
 }
 
@@ -59,6 +59,10 @@ body {
 }
 
 /* Profile */
+.profile {
+    margin-bottom: 10rem;
+}
+
 .heading-profile {
     color: var(--text2);
     font-family: Roboto Slab, serif;
@@ -91,6 +95,11 @@ body {
     font-size: 1rem;
     line-height: 1.6;
 }
+/* akhir profile */
+
+/* about us */
+
+/* akhir about us */
 
 /* media */
 @media (max-width: 768px) {
