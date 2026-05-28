@@ -1,150 +1,165 @@
 :root {
-    --bg: #0a0a0a;
-    --bg2: #0f0f0f;
-    --text: #ddd6fe;
-    --text2: #8b5cf6;
-    --dp: #6d28d9;
+  --bg: #0a0a0a;
+  --bg2: #0f0f0f;
+  --text: #ddd6fe;
+  --text2: #8b5cf6;
+  --dp: #6d28d9;
 }
 
 body {
-    min-height: 4000px;
-    background-color: var(--bg);
+  min-height: 4000px;
+  background-color: var(--bg);
 }
 
 #welcome {
-    background-image: url("./img/screen.PNG");
-    background-size: cover;
-    background-position: center;
-    justify-content: center;
-    align-items: center;
-    padding-top: 6rem;
-    padding-bottom: 12rem;
-    min-height: 100vh;
-    overflow: hidden;
-    background-repeat: no-repeat;
+  background-image: url("./img/screen.PNG");
+  background-size: cover;
+  background-position: center;
+  justify-content: center;
+  align-items: center;
+  padding-top: 6rem;
+  padding-bottom: 12rem;
+  min-height: 100vh;
+  overflow: hidden;
+  background-repeat: no-repeat;
 }
 
 #welcome h1 {
-    color: #ddd6fe;
-    font-family: Roboto Slab, serif;
-    font-size: 3rem;
-    font-weight: 900;
-    text-transform: uppercase;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-
+  color: #ddd6fe;
+  font-family:
+    Roboto Slab,
+    serif;
+  font-size: 3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 #welcome h3 {
-    font-size: 2rem;
-    font-weight: 400;
-    font-family: Roboto Slab, serif;
-    color: #fff;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  font-size: 2rem;
+  font-weight: 400;
+  font-family:
+    Roboto Slab,
+    serif;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 }
 
 #welcome h2 {
-    font-size: 4rem;
-    font-weight: 900;
-    font-family: arial, sans-serif;
-    color: var(--text2);
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  font-size: 4rem;
+  font-weight: 900;
+  font-family: arial, sans-serif;
+  color: var(--text2);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
 #welcome p {
-    font-size: 1rem;
-    font-weight: 400;
-    font-family: Roboto Slab, serif;
-    color: var(--text);
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  font-size: 1rem;
+  font-weight: 400;
+  font-family:
+    Roboto Slab,
+    serif;
+  color: var(--text);
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 }
 
 /* Profile */
 .profile {
-    margin-bottom: 10rem;
+  margin-bottom: 10rem;
 }
 
 .heading-profile {
-    color: var(--text2);
-    font-family: Roboto Slab, serif;
-    font-size: 2.5rem;
+  color: var(--text2);
+  font-family:
+    Roboto Slab,
+    serif;
+  font-size: 2.5rem;
 }
 
 #profile img {
-    width: 550px;
-    height: 400px;
-    object-fit: cover;
-    border-radius: 10px;
-    border: 2.8px solid var(--dp);
-    margin-top: 2rem
+  width: 550px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2.8px solid var(--dp);
+  margin-top: 2rem;
 }
 
 .profile-body {
-    padding: 2rem;
+  padding: 2rem;
 }
 
 .profile-body h1 {
-    color: var(--text2);
-    font-family: Roboto Slab, serif;
-    font-size: 2rem;
-    margin-bottom: 1rem;
+  color: var(--text2);
+  font-family:
+    Roboto Slab,
+    serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
 }
 
 .profile-body p {
-    color: var(--text);
-    font-family: Roboto Slab, serif;
-    font-size: 1rem;
-    line-height: 1.6;
+  color: var(--text);
+  font-family:
+    Roboto Slab,
+    serif;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 /* akhir profile */
 
 /* about us */
 #about-us {
-    background-color: var(--bg2);
-    padding-bottom: 10rem;
-    padding-top: 3rem;
+  background-color: var(--bg2);
+  padding-bottom: 10rem;
+  padding-top: 3rem;
 }
 
-.about h1{
-    color: var(--text2);
-    font-family: Roboto Slab, serif;
-    font-size: 2.5rem;
+.about h1 {
+  color: var(--text2);
+  font-family:
+    Roboto Slab,
+    serif;
+  font-size: 2.5rem;
 }
 
 .card {
-    background-color: var(--bg); /* Warna abu gelap */
-     border: 1px solid var(--dp);
+  background-color: var(--bg); /* Warna abu gelap */
+  border: 1px solid var(--dp);
 }
 .card-header {
-    background-color: var(--bg); /* Warna abu lebih gelap untuk header */
-    color: var(--text2);
-    font-family: Roboto Slab, serif;
-    font-size: 1.5rem;
-    border-bottom: 1px solid var(--dp);
+  background-color: var(--bg); /* Warna abu lebih gelap untuk header */
+  color: var(--text2);
+  font-family:
+    Roboto Slab,
+    serif;
+  font-size: 1.5rem;
+  border-bottom: 1px solid var(--dp);
 }
 
 .card-body {
-    color: var(--text);
-    font-family: Roboto Slab, serif;
-    font-size: 1rem;
-    line-height: 1.6;
-    border-color: var(--dp) !important;
+  color: var(--text);
+  font-family:
+    Roboto Slab,
+    serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  border-color: var(--dp) !important;
 }
 
 /* akhir about us */
 
 /* media */
 @media (max-width: 768px) {
-    .navbar-collapse {
-        background-color: rgba(26, 26, 26, 0.95); 
-        padding: 1rem;
-        border-radius: 10px;
-        margin-top: 10px;
-    }
-    
-    .nav-link {
-        padding: 10px 0;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
+  .navbar-collapse {
+    background-color: rgba(26, 26, 26, 0.95);
+    padding: 1rem;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  .nav-link {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
 }
-
-
