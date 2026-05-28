@@ -1,6 +1,6 @@
 :root {
     --bg: #0a0a0a;
-    --bg2: #1b1b1b;
+    --bg2: #0f0f0f;
     --text: #ddd6fe;
     --text2: #8b5cf6;
     --dp: #6d28d9;
@@ -98,7 +98,29 @@ body {
 /* akhir profile */
 
 /* about us */
+#about-us {
+    background-color: var(--bg2);
+}
 
+.card {
+    background-color: var(--bg); /* Warna abu gelap */
+     border: 1px solid var(--dp);
+}
+.card-header {
+    background-color: var(--bg); /* Warna abu lebih gelap untuk header */
+    color: var(--text2);
+    font-family: Roboto Slab, serif;
+    font-size: 1.5rem;
+    border-bottom: 1px solid var(--dp);
+}
+
+.card-body {
+    color: var(--text);
+    font-family: Roboto Slab, serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    border-color: var(--dp) !important;
+}
 /* akhir about us */
 
 /* media */
