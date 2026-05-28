@@ -148,6 +148,16 @@ body {
 }
 
 /* akhir about us */
+/* gallery */
+.heading-gallery {
+  color: var(--text2);
+  font-family:
+    Roboto Slab,
+    serif;
+  font-size: 2.5rem;
+  margin: 1.5rem
+}
+/* akhir gallery */
 
 /* media */
 @media (max-width: 768px) {
