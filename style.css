@@ -1,5 +1,6 @@
 :root {
-    --bg: #1a1a1a;
+    --bg: #0a0a0a;
+    --bg2: #1b1b1b;
     --text: #ddd6fe;
     --text2: #8b5cf6;
 }
@@ -27,6 +28,7 @@ body {
     font-size: 3rem;
     font-weight: 900;
     text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 
 }
 
@@ -35,6 +37,7 @@ body {
     font-weight: 400;
     font-family: Roboto Slab, serif;
     color: #fff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 }
 
 #welcome h2 {
@@ -42,6 +45,7 @@ body {
     font-weight: 900;
     font-family: arial, sans-serif;
     color: var(--text2);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
 #welcome p {
@@ -49,6 +53,11 @@ body {
     font-weight: 400;
     font-family: Roboto Slab, serif;
     color: var(--text);
+}
+
+/* Profile */
+#profile h1 {
+    color: var(--text2);
 }
 
 /* media */
