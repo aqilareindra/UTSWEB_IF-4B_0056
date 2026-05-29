@@ -8,6 +8,7 @@
 
 body {
     background-color: var(--bg);
+    min-height: 1000px;
 }
 
 .head-gallery {
@@ -28,5 +29,10 @@ body {
 .head-gallery {
     color: var(--text);
     font-weight: 400;
+}
+
+.card {
+    background-color: var(--bg2);
+    border: 1px solid var(--dp);
 }
 
