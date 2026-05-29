@@ -8,7 +8,7 @@
 
 body {
     background-color: var(--bg);
-    min-height: 1000px;
+    min-height: 1100px;
 }
 
 .head-gallery {
@@ -33,6 +33,16 @@ body {
 
 .card {
     background-color: var(--bg2);
-    border: 1px solid var(--dp);
+    border: 1.5px solid #3f3f3f;
 }
 
+.card-title {
+    font-family: Roboto Slab;
+    color: var(--text2);
+    font-weight: 900;
+}
+
+.card-text {
+    color: #afaeae;
+    font-weight: 300;
+}
