@@ -1,4 +1,8 @@
 <?php
+// Tambahkan 2 baris ini di paling atas sementara untuk debug
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
 session_start();
 require_once 'config/database.php';
 /** @var \mysqli $conn */
